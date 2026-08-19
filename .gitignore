@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.idea/
+.vscode/
+
+# We commit the model in this simple project for easier deployment
+# If the model was large, we would ignore it and train during CI
+# models/*.pkl
